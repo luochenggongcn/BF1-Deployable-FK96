@@ -6,7 +6,7 @@
 - 比机枪版多一步：Complete Bundles 之后要手动补 **6 个动画资源**，否则开局就闪退
 - 离线版 + BF1BOT 环境实测通过：西奈沙漠、亚眠、武普库夫山口（征服）。其他地图和模式没有测过
 
-机枪版做法见 [BF1-Deployable-MG](https://github.com/luochenggongcn/BF1-Deployable-MG)。
+同系列：[BF1-Deployable-MG](https://github.com/luochenggongcn/BF1-Deployable-MG)（机枪）、[BF1-Deployable-BL9](https://github.com/luochenggongcn/BF1-Deployable-BL9)（BL 9.2 攻城炮）。
 
 > **English summary**
 > Point the `Vehicle` field of the HE mortar's `VehicleProjectileEntityData`
@@ -111,7 +111,7 @@ python apply_fk96.py buffs
 
 ## 已知限制
 
-- 占用高爆迫击炮这个装备，和机枪版二选一；空爆迫击炮不受影响。
+- 占用高爆迫击炮这个装备，和机枪版、BL9 版三选一；空爆迫击炮不受影响。
 - 部署界面的名称和图标仍是迫击炮的。
 - 用 BF1BOT 的话建议禁止机器人使用 `U_Mortar_HE`。
 
