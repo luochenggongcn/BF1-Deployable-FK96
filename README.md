@@ -117,7 +117,7 @@ python apply_fk96.py buffs
 
 ## 致谢与许可
 
-- B站 UP 主 **bili_19547018715**：最先做出离线版《战地1》（视频《战地1 离线人机测试版发布》）
+- B站 UP 主 **bili_19547018715**
 
 说明文档和 `apply_fk96.py` 以 MIT 许可发布（见 `LICENSE`）。游戏资源版权归 EA / DICE 所有。
 
